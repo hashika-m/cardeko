@@ -1,4 +1,6 @@
-const API_BASE = '/api';
+// const API_BASE = '/api';
+// production:
+const API_BASE='https://cardeko.onrender.com'
 
 async function request(endpoint, options = {}) {
   const response = await fetch(`${API_BASE}${endpoint}`, {
